@@ -14,8 +14,9 @@ services:
       # 基本設定
       EULA: "TRUE"  # Minecraft使用許諾契約への同意
       TZ: "Asia/Tokyo"  # タイムゾーン（日本時間）
-      TYPE: "VANILLA"  # サーバータイプ
-      VERSION: "1.21.8"  # Minecraftバージョン
+      VERSION: latest  # Minecraftバージョン
+      TYPE: "NEOFORGE"  # サーバータイプ
+      NEOFORGE_VERSION: latest  # NEOFORGEバージョン
       MEMORY: "6G"  # 使用メモリ容量
       GUI: "FALSE"  # GUI無効化（Docker環境用）
 
